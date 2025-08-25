@@ -1,12 +1,64 @@
-# React + Vite
+# Todo List App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository contains the source code for a simple ReactJS-based Todo List application that lets you add, check off, and delete tasks. Styled with custom CSS for a clean, modern look.
 
-Currently, two official plugins are available:
+## Technologies Used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+* **ReactJS:** The core library for building the user interface.
+* **CSS:** For styling the application.
+* **Git:** For version control.
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **Add Todos:** Type a task and add it to your list.
+* **Delete Todos:** Remove tasks you no longer need.
+* **Mark as Completed:** Click the checkbox to mark a task as done (with visual feedback).
+* **Responsive UI:** Works well on desktop and mobile.
+
+## Getting Started
+
+### Prerequisites
+
+* Node.js
+* npm
+
+To run this project locally, follow these steps:
+
+1.  **Clone the repository:**
+
+    ```bash
+    git clone https://github.com/Darasimi010/todolist.git
+    ```
+
+2.  **Navigate to the project directory:**
+
+    ```bash
+    cd todolist
+    ```
+
+3.  **Install dependencies:**
+
+    ```bash
+    npm install  # or yarn install
+    ```
+
+4.  **Start the development server:**
+
+    ```bash
+    npm run dev
+    ```
+
+5.  Open your browser and navigate to `http://localhost:5173`.
+
+## Deployment
+
+This portfolio is deployed on Netlify. You can view it live at: https://darasimi-todo-list.netlify.app/
+
+## Customization
+
+ * **Styling:** Edit styles.css to change colors or layout.
+ * **Features:** Extend by adding edit, filter, or persistence (localStorage).
+
+## Author
+
+* Darasimi010 - https://github.com/Darasimi010/
